@@ -5,11 +5,15 @@ There are a number of dynamic tags you can use in single product templates, or i
 
 ## Advanced Stock
 
+**Usage**: Product single template, or Loop
+
 The special feature of this label is that it is displayed when the product is below a set stock level treshold.You can use the **{remainingstock}** macro to return how much stock is currently in stock.
 
 ![image](https://github.com/Lonsdale201/dynamic-elementor-extension/assets/23199033/c99da0d8-0e02-4d85-9394-c0aeb84fd155)
 
 ## Advanced Sale Badge
+
+**Usage**: Product single template, or Loop
 
 This is a highly configurable badge dynamic tag that can handle 3 things differently, and you can use two extra macros.
 
@@ -24,6 +28,8 @@ If the discount rate, comes out to 0, or the user could buy the product for free
 ![image](https://github.com/Lonsdale201/dynamic-elementor-extension/assets/23199033/616598ec-e31a-452c-9904-54af00e8a384)
 
 ## Advanced Product Category
+
+**Usage**: Archive product pages, Shop page or anything else, except Single product templates and loop.
 
 > [!IMPORTANT]
 > Dont use in the Product Single template, or Product Loop
@@ -40,6 +46,8 @@ If you use Curreny Query and the user reaches the last product level, by default
 
 ## Cart Values
 
+**Usage**: Anywhere on your site
+
 > [!IMPORTANT]
 > Please note that only page reloads can update the tag data, and not AJAX based.
 
@@ -47,3 +55,51 @@ Displays the contents of the basket of the current visitor (or user). You can ch
 
 ![image](https://github.com/Lonsdale201/dynamic-elementor-extension/assets/23199033/d66c2180-65ef-4ded-a034-4262dc48bf28)
 
+## Cart Tax Values
+
+**Usage**: Anywhere on your site
+
+This returns the tax amount of the cart.
+
+![image](https://github.com/Lonsdale201/dynamic-elementor-extension/assets/23199033/0f26c16c-9cea-49ed-81e7-eb50aa102fe7)
+
+
+## Free Shipping Amount
+
+**Usage**: Anywhere on your site
+
+If you have set free shipping and added an amount limit, it will return the value of that limit.
+
+## Product Height
+
+**Usage**: Product single template, or Loop
+
+Displays the height of the product if set
+
+## Product Lenght
+
+Displays the lenght of the product if set
+
+## Product Shipping class
+
+if the product has a delivery class set it will tell you which one
+
+## Product Width
+
+Displays the width of the product if set
+
+## Product Weight 
+
+Displays the weight of the product if set
+
+## Product Attributes
+
+This Dynamic tag can display attributes for a given product in several ways. 
+
+Display all attributes or only specific ones. Attribute Label, or the value, or both. Display format. You can set all of these. The Dynamic tag gives you the option to display the attributes for the product in some format type: UL, OL, Inline
+
+![image](https://github.com/Lonsdale201/dynamic-elementor-extension/assets/23199033/d982a1bf-9c67-46af-82cc-14022de0ae20)
+
+## Purchased Badge
+
+This allows you to display a text if the logged in user has already purchased the product at least once.
