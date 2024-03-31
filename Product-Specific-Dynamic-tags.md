@@ -146,6 +146,8 @@ Customizable text if the product is featured.
 
 ## Product Gallery Image
 
+**Usage**: Product single template, or Loop
+
 This is a special label for Image (media) items only. You can tag a single image from the product gallery, and you can set which one it should be (image index)
 0 always means the first image, don't forget it.
 
@@ -155,3 +157,10 @@ If you enter too high an index number, or the product doesn't have a gallery set
 
 
 ![image](https://github.com/Lonsdale201/dynamic-elementor-extension/assets/23199033/56481eb7-8af4-4b0d-a590-bc52ff7f9726)
+
+## Sale time
+
+**Usage**: Product single template, or Loop
+
+This dynamic tag will return the date when the product promotion ends. It can only be used for date widgets. For example, the Countdown widget.
+The return date: day, hour, minute and second.
