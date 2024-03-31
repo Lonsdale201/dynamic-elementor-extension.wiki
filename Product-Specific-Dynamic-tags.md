@@ -78,21 +78,31 @@ Displays the height of the product if set
 
 ## Product Lenght
 
+**Usage**: Product single template, or Loop
+
 Displays the lenght of the product if set
 
 ## Product Shipping class
+
+**Usage**: Product single template, or Loop
 
 if the product has a delivery class set it will tell you which one
 
 ## Product Width
 
+**Usage**: Product single template, or Loop
+
 Displays the width of the product if set
 
 ## Product Weight 
 
+**Usage**: Product single template, or Loop
+
 Displays the weight of the product if set
 
 ## Product Attributes
+
+**Usage**: Product single template, or Loop
 
 This Dynamic tag can display attributes for a given product in several ways. 
 
@@ -102,4 +112,46 @@ Display all attributes or only specific ones. Attribute Label, or the value, or 
 
 ## Purchased Badge
 
+**Usage**: Product single template, or Loop
+
 This allows you to display a text if the logged in user has already purchased the product at least once.
+
+## Stock Quantity Extra
+
+**Usage**: Product single template, or Loop
+
+It can be useful in some cases. You can change what label should be displayed for in stock and out of stock (and of course the associated value). You can hide if the product is out of stock or if no stock management is enabled. 
+
+![image](https://github.com/Lonsdale201/dynamic-elementor-extension/assets/23199033/9cfb72c2-c052-4f3a-98da-40bb019c7aa5)
+
+## Stock Quantity
+
+**Usage**: Product single template, or Loop
+
+It only returns the stock count, but does not add whether I have stock or not. Useful for label calculations, as it only gives a number as a return value. You can use this dynamic tag in both text and number controls in Elementor.
+
+## Special badge
+
+**Usage**: Product single template, or Loop
+
+This Dynamic tag gives you the opportunity to label products, for example if they are Featured, or because they are virtual, or downloadable, or if they are sold individually. You can use the default texts from the language translation, but you can also enter your own. If you don't want something to appear in any of the 4 options, you can exclude it.
+
+![image](https://github.com/Lonsdale201/dynamic-elementor-extension/assets/23199033/95d5c39a-363b-4eba-a484-ede4c888e6eb)
+
+## Featured badge
+
+**Usage**: Product single template, or Loop
+
+Customizable text if the product is featured.
+
+## Product Gallery Image
+
+This is a special label for Image (media) items only. You can tag a single image from the product gallery, and you can set which one it should be (image index)
+0 always means the first image, don't forget it.
+
+Useful, for example, for widgets where you want to display a different image on hover, because you can set it to be the first image in the gallery, and then on hover the second image in the gallery (which will be indexed to 1) (for example, a flipbox widget)
+
+If you enter too high an index number, or the product doesn't have a gallery set, you can set it to automatically replace with the product featured image
+
+
+![image](https://github.com/Lonsdale201/dynamic-elementor-extension/assets/23199033/56481eb7-8af4-4b0d-a590-bc52ff7f9726)
