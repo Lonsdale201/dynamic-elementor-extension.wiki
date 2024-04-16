@@ -164,3 +164,19 @@ If you enter too high an index number, or the product doesn't have a gallery set
 
 This dynamic tag will return the date when the product promotion ends. It can only be used for date widgets. For example, the Countdown widget.
 The return date: day, hour, minute and second.
+
+## Next Product / Previous Product
+
+**Usage**: Product single template
+
+You can use this tag to create previous and next product links, where you can return the name, link, or price of the next product next to the link (and the featured image in a separate tag.), and also the Previous product too. useful if you want to create your own next prev pagination inside your current product.
+
+![image](https://github.com/Lonsdale201/dynamic-elementor-extension/assets/23199033/8f533569-c72d-4ead-aed8-fd2d7b3672ca)
+![image](https://github.com/Lonsdale201/dynamic-elementor-extension/assets/23199033/fdd066b2-de08-4167-a65b-d0465d0ccb6f)
+
+## Next Product Image / Previous Product image
+
+**Usage**: Product single template
+Show previous and next product featured image. Like the Next Product / Previous Product dynamic tags.
+
+
