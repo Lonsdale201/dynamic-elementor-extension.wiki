@@ -52,4 +52,4 @@ To retrieve the data, use the Current membership Data dynamic tag.
 ![image](https://github.com/Lonsdale201/dynamic-elementor-extension/assets/23199033/6128d45b-a380-469c-a1d7-bcb60623b9c9)
 The data that can be retrieved using the dynamic tag: **Plan name, Next bill (if use subscriptions), status, member since, Expires, remaning time**
 
-
+**If you want to hide a piece of data from the current membership data when the memberhsip has expired, you can use our extra jetengine dynamic visibility condition : Current Membership Expired**
