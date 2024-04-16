@@ -32,11 +32,11 @@ It will only not add plans that it does not have. If you choose Any status it do
 
 How to use and combine with the Query builder and listing grid?
 
-1, Create a new Query. Query type: Post 
-2, In the general section **Post type** selection choose Members (this is the name of one of woocommerce's membership CPTs.)
-3, In the general section, **Post status** select: Any. (Since there are special statuses here, the macro will filter it.)
-4, In the Post & page section the **Post In** input select the **WC Current User Active Memberships** macro, and choose the membership status.
-5, Done!
+* 1, Create a new Query. Query type: Post 
+* 2, In the general section **Post type** selection choose Members (this is the name of one of woocommerce's membership CPTs.)
+* 3, In the general section, **Post status** select: Any. (Since there are special statuses here, the macro will filter it.)
+* 4, In the Post & page section the **Post In** input select the **WC Current User Active Memberships** macro, and choose the membership status.
+* 5, Done!
 
 ![image](https://github.com/Lonsdale201/dynamic-elementor-extension/assets/23199033/b2ff7b8e-aa8e-4c3b-bd66-fcc0c48cb67c)
 ![image](https://github.com/Lonsdale201/dynamic-elementor-extension/assets/23199033/920145bf-6f5b-4a04-ac4a-e9afcd02342d)
