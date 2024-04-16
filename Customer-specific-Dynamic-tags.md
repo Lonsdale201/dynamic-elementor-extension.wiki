@@ -31,4 +31,18 @@ This returns a list of all products purchased at least once by that current user
 
 Returns how much the user has spent on the webshop so far. It uses wc *get_total_spent*.
 
+## My Account Menu Links
 
+![image](https://github.com/Lonsdale201/dynamic-elementor-extension/assets/23199033/69c5f0a2-4b3d-4fef-9d4b-5079e2649ac2)
+
+Returns links to the default and custom endpoints of my account (if they were created correctly), some custom endpoints may not be listed (rare case)
+
+## Last Order
+
+You can select the details of the current user's last order for a wide range of order details.
+
+![image](https://github.com/Lonsdale201/dynamic-elementor-extension/assets/23199033/aa6bcdd8-4908-44db-8c55-891f2e330d34)
+
+## User role
+
+Returns the name of the current user role (in human readable format)
