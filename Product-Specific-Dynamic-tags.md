@@ -38,11 +38,12 @@ This label is different from the others. It does not return a specific product c
 
 You can use it anywhere, or in the archive template, because you can set the internal Query to be based on the current Query or always return all values.
 
-The output can be inline, or UL listing based. You can set term counters, linking, and to hide empty values.
+The output can be inline, or UL listing based. You can set term counters, linking, and to hide empty values, always show back to option, and supporting multi-level display mode (only if the output is a list format)
 
 If you use Curreny Query and the user reaches the last product level, by default nothing is displayed. But you can convert it to a Breadcumb type back to prev link. Here you can use a **{prev_cat}** macro that always returns the name of the category at the previous level.
 
-![image](https://github.com/Lonsdale201/dynamic-elementor-extension/assets/23199033/fe517941-136e-4e65-b3c1-1e4c448a395e)
+![image](https://github.com/Lonsdale201/dynamic-elementor-extension/assets/23199033/3cb3d34b-b30b-424b-9989-a9c9d772d1ee)
+
 
 ## Cart Values
 
