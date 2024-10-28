@@ -47,12 +47,15 @@ Where: Single Course template / Single post template (related to course) // Cour
 
 You can show or hide an item based on checking the current user completed the current course
 
+
 ## Woo Membership specific conditions
 Link: https://woocommerce.com/products/woocommerce-memberships/
 
 * Current Membership Expired
 * User Membership Access Can View
 * Access Memberships
+
+### Usage
 
 #### Current Membership Expired
 Where: You can only use it in jetengine listing grid, where you list Woo memership
@@ -66,3 +69,26 @@ Where: Anywhere on your site
 
 This is technically the Woo Membership condition available in elementor, just ported to jetengine. Support the Any membership option. If you are select multiple membership the relation is **AND**.
 ![image](https://github.com/user-attachments/assets/85d59236-a4dc-4feb-92d1-3a85b9657bf3)
+
+## Subscriptions specific conditions
+Link: https://woocommerce.com/products/woocommerce-subscriptions/
+
+* Has Active Subscriptions With Selected Statuses
+
+### Usage
+
+#### Has Active Subscriptions With Selected Statuses
+Where: Anywhere on your site
+
+You can use it anywhere. It takes the current user into account, and whether you have a subscription to it based on the status or statuses you have entered
+
+## Woo related condition
+
+* User Reviewed Product
+
+### Usage
+
+#### User Reviewed Product
+Where: Product single template / loop / listing grid
+
+condition setting, which takes into account whether the current logged-in user has already submitted a review for the given product. (It only takes taken into account what has been accepted)
