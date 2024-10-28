@@ -178,11 +178,13 @@ You can use this tag to create previous and next product links, where you can re
 ## Next Product Image / Previous Product image
 
 **Usage**: Product single template
+
 Show previous and next product featured image. Like the Next Product / Previous Product dynamic tags.
 
 ## Variable price
 
 **Usage**: Product single template / Loop
+
 With this label you can display the price of a product with a specific different formatting if it is a variation. It supports 3 formats, show the lowest price, the highest price or both. You can also set a separate separator for both.
 With a switch you can set to show only if the product is variation
 
