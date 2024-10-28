@@ -38,11 +38,11 @@ This label is different from the others. It does not return a specific product c
 
 You can use it anywhere, or in the archive template, because you can set the internal Query to be based on the current Query or always return all values.
 
-The output can be inline, or UL listing based. You can set term counters, linking, and to hide empty values, always show back to option, and supporting multi-level display mode (only if the output is a list format)
+The output can be inline, or UL listing based. You can set term counters, linking, and to hide empty values, always show back to option, show back to shop, hide the default uncategorized category, and supporting multi-level display mode (only if the output is a list format)
 
 If you use Curreny Query and the user reaches the last product level, by default nothing is displayed. But you can convert it to a Breadcumb type back to prev link. Here you can use a **{prev_cat}** macro that always returns the name of the category at the previous level.
 
-![image](https://github.com/Lonsdale201/dynamic-elementor-extension/assets/23199033/3cb3d34b-b30b-424b-9989-a9c9d772d1ee)
+![image](https://github.com/user-attachments/assets/3b764582-fbb1-4afb-ae7c-87b4746fe224)
 
 
 ## Cart Values
@@ -107,9 +107,9 @@ Displays the weight of the product if set
 
 This Dynamic tag can display attributes for a given product in several ways. 
 
-Display all attributes or only specific ones. Attribute Label, or the value, or both. Display format. You can set all of these. The Dynamic tag gives you the option to display the attributes for the product in some format type: UL, OL, Inline
+Display all attributes or only specific ones. Attribute Label, or the value, or both. Display format. You can set all of these. The Dynamic tag gives you the option to display the attributes for the product in some format type: UL, OL, Inline. You can set to enable linkable, and now in the Label/value option you have a new shuffix option
 
-![image](https://github.com/Lonsdale201/dynamic-elementor-extension/assets/23199033/d982a1bf-9c67-46af-82cc-14022de0ae20)
+![image](https://github.com/user-attachments/assets/3ffb9d5c-a484-4e7a-9751-b35f1becb56f)
 
 ## Purchased Badge
 
@@ -180,4 +180,11 @@ You can use this tag to create previous and next product links, where you can re
 **Usage**: Product single template
 Show previous and next product featured image. Like the Next Product / Previous Product dynamic tags.
 
+## Variable price
+
+**Usage**: Product single template / Loop
+With this label you can display the price of a product with a specific different formatting if it is a variation. It supports 3 formats, show the lowest price, the highest price or both. You can also set a separate separator for both.
+With a switch you can set to show only if the product is variation
+
+![image](https://github.com/user-attachments/assets/e343e38b-daa4-4c34-ae00-10b7f664feb0)
 
