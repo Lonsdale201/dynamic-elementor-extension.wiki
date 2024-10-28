@@ -11,6 +11,14 @@ The Query Type should be Wc Product Query. In the general section, in Includes, 
 
 ![image](https://github.com/Lonsdale201/dynamic-elementor-extension/assets/23199033/2fcfcda1-6ffc-4880-91f7-cc850db67628)
 
+## WC Loop Products
+
+A single macro that completely covers product listing (archive type) using Query Builder. With this macro, the listing grid, 8or any widget with a query builder query), when placed on the shop page (template) or on the archive page, will display the products accordingly.
+
+The **Query Type** set to **WC Product Query**. In the **general** section navigate the **Include** section, and use the **WC Loop Products** macro
+
+![image](https://github.com/user-attachments/assets/af43e9e2-3b20-42ba-9522-6820d1de93b9)
+
 
 ## WC Membership Access Posts
 (Only if you have Woo Membership plugin installed)
@@ -53,3 +61,27 @@ To retrieve the data, use the Current membership Data dynamic tag.
 The data that can be retrieved using the dynamic tag: **Plan name, Next bill (if use subscriptions), status, member since, Expires, remaning time**
 
 **If you want to hide a piece of data from the current membership data when the memberhsip has expired, you can use our extra jetengine dynamic visibility condition : Current Membership Expired**
+
+## Learndash Specific Macros
+
+Using the following macros in Query Builder is the most recommended, but does not exclude other options.
+
+* LD User Courses
+* LD Course Access Type Query
+* LD Course Prerequisites Query
+
+### LD User Courses
+In the query builder, set the post type to course, then navigate to the Post & Page section. For the **Post in** option, click on the dynamic label and select **LD User Courses** macro from the list.
+![image](https://github.com/user-attachments/assets/62fd2779-1ee3-4778-b22f-a981b4b68d94)
+
+What is important to know is that it always tries to retrieve courses related to the current user. In the extra select field, you can choose to list all the ones it has, only the ones it has in progress (i.e. not yet completed), or only the ones it has completed.
+
+### LD Course Access Type Query
+In the query builder, set the post type to course, then navigate to the Post & Page section. For the **Post in** option, click on the dynamic label and select **LD Course Access Type Query** macro from the list.
+
+Here you can query for courses by access type(s). You can also use the jetsmartfilter + Query Builder combination to create your own filter with the access types.
+
+### LD Course Prerequisites Query
+In the query builder, set the post type to course, then navigate to the Post & Page section. For the **Post in** option, click on the dynamic label and select **LD Course Prerequisites Query** macro from the list.
+
+This is very interesting. If you place the display, for example the lisitng grid on the course single page, and if you have a prerequisite set for the add course (you need to complete one of the courses), it will list them (you can also retrieve this with a dynamic tag)
