@@ -46,3 +46,23 @@ You can show or hide an item based on checking the current course reached a Stud
 Where: Single Course template / Single post template (related to course) // Course listing (JetEngine)
 
 You can show or hide an item based on checking the current user completed the current course
+
+## Woo Membership specific conditions
+Link: https://woocommerce.com/products/woocommerce-memberships/
+
+* Current Membership Expired
+* User Membership Access Can View
+* Access Memberships
+
+#### Current Membership Expired
+Where: You can only use it in jetengine listing grid, where you list Woo memership
+Help: https://github.com/Lonsdale201/dynamic-elementor-extension/wiki/JetEngine-extra-Macros#how-to-build-a-listing-with-the-memberhsip-with-current-user-membership-details
+
+#### User Membership Access Can View
+Main check method to determine if the user can view the current post based on membership
+
+#### Access Memberships
+Where: Anywhere on your site
+
+This is technically the Woo Membership condition available in elementor, just ported to jetengine. Support the Any membership option. If you are select multiple membership the relation is **AND**.
+![image](https://github.com/user-attachments/assets/85d59236-a4dc-4feb-92d1-3a85b9657bf3)
