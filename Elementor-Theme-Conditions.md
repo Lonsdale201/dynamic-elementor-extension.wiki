@@ -54,3 +54,18 @@ This allows you to display a product single template for your product that loads
 
 ### Is Product Variable
 This allows you to display a product single template for your product that loads if the product is Variable type
+
+## Other not Woo related Conditions
+These conditions are more general and cannot be used when creating a product-specific template. But you can use it for a header, or footer,  or something more general. (single not supported yet)
+
+![image](https://github.com/user-attachments/assets/0dcc459e-5021-44dd-b148-b6b3ff3a70dc)
+
+* User status: Logged in / Logged out
+* User role: You can choose from all available user roles
+* Current User Not Have Active Subscriptions
+
+### Current User Not Have Active Subscriptions
+**Required extra plugin** : WooCommerce Subscriptions
+Link: https://woocommerce.com/products/woocommerce-subscriptions/
+
+You can use it to load the template if the user doesn't have a subscription yet, ideal for Popups for example.
