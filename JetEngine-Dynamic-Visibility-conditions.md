@@ -122,3 +122,14 @@ condition setting, which takes into account whether the current logged-in user h
 
 **Group:** Other
 
+This visibility condition function checks whether the specified text is present in the current page's URL. For example:
+**example.com/test/test2**
+
+If you specify "test2" in the visibility settings (value field), the rule will be applied whenever "test2" is found anywhere in the current page's URL.
+
+#### Is Front Page
+**Where:** Anywhere on your site
+
+**Group:** Other
+
+This condition looks at whether the item is currently displayed on the front page of the website (which is usually the "home page").
