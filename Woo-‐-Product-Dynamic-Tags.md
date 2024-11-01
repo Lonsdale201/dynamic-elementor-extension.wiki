@@ -108,7 +108,9 @@ if the product has a delivery class set it will tell you which one
 ## Product Tabs
 
 **Usage**: Product single template, or Loop
+
 **Supported plugins:** WooCommerce, WooCommerce Tab Manager
+
 **Link:** https://woocommerce.com/products/woocommerce-tab-manager/
 
 You can retrieve the default woocommerce data for two product tabs. If you are using the Skyverge **Tab manager** plugin, you can retrieve all the tabs created in it. Output format: title or content only
