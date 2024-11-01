@@ -6,6 +6,7 @@ There are a number of dynamic tags you can use in single product templates, or i
 ## Advanced Stock
 
 **Usage**: Product single template, or Loop
+
 **Supported plugins:** WooCommerce
 
 The special feature of this label is that it is displayed when the product is below a set stock level treshold.You can use the **{remainingstock}** macro to return how much stock is currently in stock.
@@ -15,6 +16,7 @@ The special feature of this label is that it is displayed when the product is be
 ## Advanced Sale Badge
 
 **Usage**: Product single template, or Loop
+
 **Supported plugins:** WooCommerce
 
 This is a highly configurable badge dynamic tag that can handle 3 things differently, and you can use two extra macros.
@@ -32,6 +34,7 @@ If the discount rate, comes out to 0, or the user could buy the product for free
 ## Advanced Product Category
 
 **Usage**: Archive product pages, Shop page or anything else, except Single product templates and loop.
+
 **Supported plugins:** WooCommerce
 
 > [!IMPORTANT]
@@ -51,6 +54,7 @@ If you use Curreny Query and the user reaches the last product level, by default
 ## Cart Values
 
 **Usage**: Anywhere on your site
+
 **Supported plugins:** WooCommerce
 
 > [!IMPORTANT]
@@ -63,6 +67,7 @@ Displays the contents of the basket of the current visitor (or user). You can ch
 ## Cart Tax Values
 
 **Usage**: Anywhere on your site
+
 **Supported plugins:** WooCommerce
 
 This returns the tax amount of the cart.
@@ -80,6 +85,7 @@ If you have set free shipping and added an amount limit, it will return the valu
 ## Product Height
 
 **Usage**: Product single template, or Loop
+
 **Supported plugins:** WooCommerce
 
 Displays the height of the product if set
@@ -94,6 +100,7 @@ Displays the lenght of the product if set
 ## Product Shipping class
 
 **Usage**: Product single template, or Loop
+
 **Supported plugins:** WooCommerce
 
 if the product has a delivery class set it will tell you which one
@@ -112,6 +119,7 @@ You can retrieve the default woocommerce data for two product tabs. If you are u
 ## Product Width
 
 **Usage**: Product single template, or Loop
+
 **Supported plugins:** WooCommerce
 
 Displays the width of the product if set
@@ -126,6 +134,7 @@ Displays the weight of the product if set
 ## Product Attributes
 
 **Usage**: Product single template, or Loop
+
 **Supported plugins:** WooCommerce
 
 This Dynamic tag can display attributes for a given product in several ways. 
@@ -137,6 +146,7 @@ Display all attributes or only specific ones. Attribute Label, or the value, or 
 ## Purchased Badge
 
 **Usage**: Product single template, or Loop
+
 **Supported plugins:** WooCommerce
 
 This allows you to display a text if the logged in user has already purchased the product at least once.
@@ -144,6 +154,7 @@ This allows you to display a text if the logged in user has already purchased th
 ## Stock Quantity Extra
 
 **Usage**: Product single template, or Loop
+
 **Supported plugins:** WooCommerce
 
 It can be useful in some cases. You can change what label should be displayed for in stock and out of stock (and of course the associated value). You can hide if the product is out of stock or if no stock management is enabled. 
@@ -153,6 +164,7 @@ It can be useful in some cases. You can change what label should be displayed fo
 ## Stock Quantity
 
 **Usage**: Product single template, or Loop
+
 **Supported plugins:** WooCommerce
 
 It only returns the stock count, but does not add whether I have stock or not. Useful for label calculations, as it only gives a number as a return value. You can use this dynamic tag in both text and number controls in Elementor.
@@ -160,6 +172,7 @@ It only returns the stock count, but does not add whether I have stock or not. U
 ## Special badge
 
 **Usage**: Product single template, or Loop
+
 **Supported plugins:** WooCommerce
 
 This Dynamic tag gives you the opportunity to label products, for example if they are Featured, or because they are virtual, or downloadable, or if they are sold individually. You can use the default texts from the language translation, but you can also enter your own. If you don't want something to appear in any of the 4 options, you can exclude it.
@@ -169,6 +182,7 @@ This Dynamic tag gives you the opportunity to label products, for example if the
 ## Featured badge
 
 **Usage**: Product single template, or Loop
+
 **Supported plugins:** WooCommerce
 
 Customizable text if the product is featured.
@@ -176,6 +190,7 @@ Customizable text if the product is featured.
 ## Product Gallery Image
 
 **Usage**: Product single template, or Loop
+
 **Supported plugins:** WooCommerce
 
 This is a special label for Image (media) items only. You can tag a single image from the product gallery, and you can set which one it should be (image index)
@@ -191,6 +206,7 @@ If you enter too high an index number, or the product doesn't have a gallery set
 ## Sale time
 
 **Usage**: Product single template, or Loop
+
 **Supported plugins:** WooCommerce
 
 This dynamic tag will return the date when the product promotion ends. It can only be used for date widgets. For example, the Countdown widget.
@@ -208,6 +224,7 @@ You can use this tag to create previous and next product links, where you can re
 ## Next Product Image / Previous Product image
 
 **Usage**: Product single template
+
 **Supported plugins:** WooCommerce
 
 Show previous and next product featured image. Like the Next Product / Previous Product dynamic tags.
@@ -215,6 +232,7 @@ Show previous and next product featured image. Like the Next Product / Previous 
 ## Variable price
 
 **Usage**: Product single template / Loop
+
 **Supported plugins:** WooCommerce
 
 With this label you can display the price of a product with a specific different formatting if it is a variation. It supports 3 formats, show the lowest price, the highest price or both. You can also set a separate separator for both.
