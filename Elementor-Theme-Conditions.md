@@ -1,3 +1,5 @@
+## Description
+
 The plugin provides a variety of extra Theme Conditions. Most of them are specific to when you create a WooCommerce product template, but there are also more general conditions
 
 ![image](https://github.com/user-attachments/assets/bf18a4f7-982f-4b48-ba62-b6f06b366f10)
