@@ -13,37 +13,45 @@ The plugin currently provides 12 dnyamic visibility conditions. These are relate
 ### Usage
 
 #### Course Access Type
-Where: Single Course template / Single post template (related to course) // Course listing (JetEngine)
+**Where:** Single Course template / Single post template (related to course) // Course listing (JetEngine)
+
+**Group:** LearnDash
 
 You can show or hide an element based on the type of course access
 
 #### Course Certificates Available
-Where: Single Course template / Single post template (related to course) // Course listing (JetEngine)
+**Where:** Single Course template / Single post template (related to course) // Course listing (JetEngine)
+**Group:** LearnDash
 
 You can show or hide an element based on the current course have a Certificate. *(not whether the user has already received it)*
 
 #### User Has Not Enrolled this Course
-Where: Single Course template / Single post template (related to course) // Course listing (JetEngine)
+**Where:** Single Course template / Single post template (related to course) // Course listing (JetEngine)
+**Group:** LearnDash
 
 You can show or hide an element based on the current course, and the current user is not enrolled the course. (so not yet a student of the course)
 
 #### Current user enrolled course
-Where: Single Course template / Single post template (related to course) // Course listing (JetEngine)
+**Where:** Single Course template / Single post template (related to course) // Course listing (JetEngine)
+**Group:** LearnDash
 
 You can show or hide an element based on the current user enrolled the current course
 
 #### Not Have Enough Points
-Where: Single Course template / Single post template (related to course) // Course listing (JetEngine)
+**Where:** Single Course template / Single post template (related to course) // Course listing (JetEngine)
+**Group:** LearnDash
 
 You can show or hide an item based on checking whether the user has enough points for the current course.
 
 #### Reached Student Limit
-Where: Single Course template / Single post template (related to course) // Course listing (JetEngine)
+**Where:** Single Course template / Single post template (related to course) // Course listing (JetEngine)
+**Group:** LearnDash
 
 You can show or hide an item based on checking the current course reached a Student limit
 
 #### User Completed Current Course
-Where: Single Course template / Single post template (related to course) // Course listing (JetEngine)
+**Where:** Single Course template / Single post template (related to course) // Course listing (JetEngine)
+**Group:** LearnDash
 
 You can show or hide an item based on checking the current user completed the current course
 
@@ -58,14 +66,19 @@ Link: https://woocommerce.com/products/woocommerce-memberships/
 ### Usage
 
 #### Current Membership Expired
-Where: You can only use it in jetengine listing grid, where you list Woo memership
-Help: https://github.com/Lonsdale201/dynamic-elementor-extension/wiki/JetEngine-extra-Macros#how-to-build-a-listing-with-the-memberhsip-with-current-user-membership-details
+**Where:** You can only use it in jetengine listing grid, where you list Woo memership
+
+**Group:** Woo Membership
+
+**Help:** https://github.com/Lonsdale201/dynamic-elementor-extension/wiki/JetEngine-extra-Macros#how-to-build-a-listing-with-the-memberhsip-with-current-user-membership-details
 
 #### User Membership Access Can View
+**Group:** Woo Membership
 Main check method to determine if the user can view the current post based on membership
 
 #### Access Memberships
-Where: Anywhere on your site
+**Where:** Anywhere on your site
+**Group:** Woo Membership
 
 This is technically the Woo Membership condition available in elementor, just ported to jetengine. Support the Any membership option. If you are select multiple membership the relation is **AND**.
 ![image](https://github.com/user-attachments/assets/85d59236-a4dc-4feb-92d1-3a85b9657bf3)
@@ -78,7 +91,9 @@ Link: https://woocommerce.com/products/woocommerce-subscriptions/
 ### Usage
 
 #### Has Active Subscriptions With Selected Statuses
-Where: Anywhere on your site
+**Where:** Anywhere on your site
+
+**Group:** Woo Subscriptions
 
 You can use it anywhere. It takes the current user into account, and whether you have a subscription to it based on the status or statuses you have entered
 
@@ -89,6 +104,21 @@ You can use it anywhere. It takes the current user into account, and whether you
 ### Usage
 
 #### User Reviewed Product
-Where: Product single template / loop / listing grid
+**Where:** Product single template / loop / listing grid
+
+**Group:** WooCommerce Extra
 
 condition setting, which takes into account whether the current logged-in user has already submitted a review for the given product. (It only takes taken into account what has been accepted)
+
+## WordPress related Conditions
+
+* Check URL Path
+* Is Front Page
+
+### Usage
+
+#### Check URL Path
+**Where:** Anywhere on your site
+
+**Group:** Other
+
