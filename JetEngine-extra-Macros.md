@@ -85,3 +85,8 @@ Here you can query for courses by access type(s). You can also use the jetsmartf
 In the query builder, set the post type to course, then navigate to the Post & Page section. For the **Post in** option, click on the dynamic label and select **LD Course Prerequisites Query** macro from the list.
 
 This is very interesting. If you place the display, for example the lisitng grid on the course single page, and if you have a prerequisite set for the add course (you need to complete one of the courses), it will list them (you can also retrieve this with a dynamic tag)
+
+### LD User Groups
+In the query builder, set the post type to course, then navigate to the Post & Page section. For the **Post in** option, click on the dynamic label and select **LD User Groups** macro from the list.
+
+This macro returns all the groups the current user has accessed, enrolled in.
