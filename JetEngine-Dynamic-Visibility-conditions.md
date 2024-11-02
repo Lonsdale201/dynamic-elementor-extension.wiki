@@ -102,6 +102,8 @@ Link: https://woocommerce.com/products/woocommerce-memberships/
 **Group:** Woo Membership
 Main check method to determine if the user can view the current post based on membership
 
+---
+
 #### Access Memberships
 **Where:** Anywhere on your site
 **Group:** Woo Membership
@@ -113,6 +115,8 @@ This is technically the Woo Membership condition available in elementor, just po
 
 ## Subscriptions specific conditions
 Link: https://woocommerce.com/products/woocommerce-subscriptions/
+
+---
 
 * Has Active Subscriptions With Selected Statuses
 
