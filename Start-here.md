@@ -1,6 +1,6 @@
 # English description
 
-This plugin is a tool that primarily extends certain functions of Elementor. The main focus is on dynamic tags, but we also enhance the Theme Conditions and Finder features. In addition to Elementor, the plugin also extends JetEngine functionalities, such as macros and the Dynamic Visibility condition system.
+This plugin is a tool that primarily extends certain functions of **Elementor**. The main focus is on **Dynamic Tags**, but we also enhance the **Theme Conditions** and **Finder** features. In addition to Elementor, the plugin also extends **JetEngine** functionalities, such as **Macros** and the **Dynamic Visibility** condition system.
 
 Elementor's dynamic tags provide additional data that is not available by default. Besides WooCommerce, we support a wide range of integrations, including LearnDash, Woo Subscriptions, and Woo Membership plugins, as well as the WooCommerce Tab Manager (by SkyVerge).
 
