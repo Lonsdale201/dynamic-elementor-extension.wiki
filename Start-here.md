@@ -8,6 +8,10 @@ Currently, the plugin does not provide widgets, but we have plans for them in th
 
 This version maintains the technical details and context of the original description.
 
+![image](https://github.com/user-attachments/assets/a6d6b9f4-aa73-4844-8831-7828cd44b260)
+![image](https://github.com/user-attachments/assets/b85dff4f-ee39-4a40-8e2b-80c59d029c49)
+
+
 # Magyar leírás
 
 Ez A bővítmény egy olyan eszköz, amely alapjában az **Elementor** egyes funkcióit bővíti ki. A legnagyobb hangsúly a **dinamikus címkéken** van, de  a **Theme Conditions**, és **Finder-t** is kiegészítjük. Kiegészítésként az Elementor mellett, a **JetEngine** funkciót is bővíti, mint a **makrókat**, és a **Dynamic Visibility** condition rendszer-t.
@@ -15,3 +19,7 @@ Ez A bővítmény egy olyan eszköz, amely alapjában az **Elementor** egyes fun
 Az Elementor dinamikus címkéi olyan kiegészítő adatokat ad, amit az Elementor alapból nem. A WooCommerce mellett, a széles skálán támogatjuk a LearnDash-t is, a Woo Subscriptions és Woo Membership bővítményeket is, továbbá a WooCommerce Tab Manager (By Skyverge), bővítményt is.
 
 Jelenleg widgeteket nem ad a bővítmény, de vannak terveink a jövőre nézve.
+
+![image](https://github.com/user-attachments/assets/da8e234d-bdb7-48f7-980f-33202b9e26f1)
+![image](https://github.com/user-attachments/assets/90acb29c-570b-449a-99e1-04bb6cb58a46)
+
