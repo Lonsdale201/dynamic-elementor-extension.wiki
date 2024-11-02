@@ -1,4 +1,17 @@
-The extension adds more than 50 extra dynamic tags to Elementor related to Woo, Woo membership, Subscriptions, and Learndash.
+# English description
 
-In addition to the tags, it adds Elementor theme conditions, jetengine macros, and visibility conditions, and also adds Elementor Finder extras.
-The wiki page has all the help you need.
+This plugin is a tool that primarily extends certain functions of Elementor. The main focus is on dynamic tags, but we also enhance the Theme Conditions and Finder features. In addition to Elementor, the plugin also extends JetEngine functionalities, such as macros and the Dynamic Visibility condition system.
+
+Elementor's dynamic tags provide additional data that is not available by default. Besides WooCommerce, we support a wide range of integrations, including LearnDash, Woo Subscriptions, and Woo Membership plugins, as well as the WooCommerce Tab Manager (by SkyVerge).
+
+Currently, the plugin does not provide widgets, but we have plans for them in the future.
+
+This version maintains the technical details and context of the original description.
+
+# Magyar leírás
+
+Ez A bővítmény egy olyan eszköz, amely alapjában az Elementor egyes funkcióit bővíti ki. A legnagyobb hangsúly a dinamikus címkéken van, de  a Theme Conditions, és Finder-t is kiegészítjük. Kiegészítésként az Elementor mellett, a JetEngine funkciót is bővíti, mint a makrókat, és a Dynamic Visibility condition rendszer-t.
+
+Az Elementor dinamikus címkéi olyan kiegészítő adatokat ad, amit az Elementor alapból nem. A WooCommerce mellett, a széles skálán támogatjuk a LearnDash-t is, a Woo Subscriptions és Woo Membership bővítményeket is, továbbá a WooCommerce Tab Manager (By Skyverge), bővítményt is.
+
+Jelenleg widgeteket nem ad a bővítmény, de vannak terveink a jövőre nézve.
