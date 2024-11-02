@@ -10,7 +10,7 @@ This version maintains the technical details and context of the original descrip
 
 # Magyar leírás
 
-Ez A bővítmény egy olyan eszköz, amely alapjában az Elementor egyes funkcióit bővíti ki. A legnagyobb hangsúly a dinamikus címkéken van, de  a Theme Conditions, és Finder-t is kiegészítjük. Kiegészítésként az Elementor mellett, a JetEngine funkciót is bővíti, mint a makrókat, és a Dynamic Visibility condition rendszer-t.
+Ez A bővítmény egy olyan eszköz, amely alapjában az **Elementor** egyes funkcióit bővíti ki. A legnagyobb hangsúly a **dinamikus címkéken** van, de  a **Theme Conditions**, és **Finder-t** is kiegészítjük. Kiegészítésként az Elementor mellett, a **JetEngine** funkciót is bővíti, mint a **makrókat**, és a **Dynamic Visibility** condition rendszer-t.
 
 Az Elementor dinamikus címkéi olyan kiegészítő adatokat ad, amit az Elementor alapból nem. A WooCommerce mellett, a széles skálán támogatjuk a LearnDash-t is, a Woo Subscriptions és Woo Membership bővítményeket is, továbbá a WooCommerce Tab Manager (By Skyverge), bővítményt is.
 
