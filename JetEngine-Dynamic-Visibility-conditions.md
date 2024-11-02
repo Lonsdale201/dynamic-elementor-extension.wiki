@@ -20,11 +20,15 @@ The plugin currently provides 12 dnyamic visibility conditions. These are relate
 
 You can show or hide an element based on the type of course access
 
+---
+
 #### Course Certificates Available
 **Where:** Single Course template / Single post template (related to course) // Course listing (JetEngine)
 **Group:** LearnDash
 
 You can show or hide an element based on the current course have a Certificate. *(not whether the user has already received it)*
+
+---
 
 #### Course Not Enrolled
 **Where:** Single Course template / Single post template (related to course) // Course listing (JetEngine)
@@ -32,11 +36,15 @@ You can show or hide an element based on the current course have a Certificate. 
 
 You can show or hide an element based on the current course, and the current user is not enrolled the course. (so not yet a student of the course)
 
+---
+
 #### Course Enrolled
 **Where:** Single Course template / Single post template (related to course) // Course listing (JetEngine)
 **Group:** LearnDash
 
 You can show or hide an element based on the current user enrolled the current course
+
+---
 
 #### Not Have Enough Points
 **Where:** Single Course template / Single post template (related to course) // Course listing (JetEngine)
@@ -44,11 +52,15 @@ You can show or hide an element based on the current user enrolled the current c
 
 You can show or hide an item based on checking whether the user has enough points for the current course.
 
+---
+
 #### Course Reached Student Limit
 **Where:** Single Course template / Single post template (related to course) // Course listing (JetEngine)
 **Group:** LearnDash
 
 You can show or hide an item based on checking the current course reached a Student limit
+
+---
 
 #### Course Completed
 **Where:** Single Course template / Single post template (related to course) // Course listing (JetEngine)
@@ -57,12 +69,16 @@ You can show or hide an item based on checking the current course reached a Stud
 
 You can show or hide an item based on checking the current user completed the current course
 
+---
+
 #### Course Part of Any Group
 **Where:** Single Course template / Single post template (related to course) // Course listing (JetEngine)
 
 **Group:** LearnDash
 
 This will check the current course, is part of any group
+
+---
 
 ## Woo Membership specific conditions
 Link: https://woocommerce.com/products/woocommerce-memberships/
@@ -80,6 +96,8 @@ Link: https://woocommerce.com/products/woocommerce-memberships/
 
 **Help:** https://github.com/Lonsdale201/dynamic-elementor-extension/wiki/JetEngine-extra-Macros#how-to-build-a-listing-with-the-memberhsip-with-current-user-membership-details
 
+---
+
 #### User Membership Access Can View
 **Group:** Woo Membership
 Main check method to determine if the user can view the current post based on membership
@@ -90,6 +108,8 @@ Main check method to determine if the user can view the current post based on me
 
 This is technically the Woo Membership condition available in elementor, just ported to jetengine. Support the Any membership option. If you are select multiple membership the relation is **AND**.
 ![image](https://github.com/user-attachments/assets/85d59236-a4dc-4feb-92d1-3a85b9657bf3)
+
+---
 
 ## Subscriptions specific conditions
 Link: https://woocommerce.com/products/woocommerce-subscriptions/
@@ -104,6 +124,8 @@ Link: https://woocommerce.com/products/woocommerce-subscriptions/
 **Group:** Woo Subscriptions
 
 You can use it anywhere. It takes the current user into account, and whether you have a subscription to it based on the status or statuses you have entered
+
+---
 
 ## Woo related condition
 
@@ -134,6 +156,8 @@ This visibility condition function checks whether the specified text is present 
 **example.com/test/test2**
 
 If you specify "test2" in the visibility settings (value field), the rule will be applied whenever "test2" is found anywhere in the current page's URL.
+
+---
 
 #### Is Front Page
 **Where:** Anywhere on your site
