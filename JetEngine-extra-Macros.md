@@ -37,6 +37,45 @@ In this Macro, you have to choose from which Membership you want the user to ret
 
 ---
 
+## WC Membership Access All Posts
+(Only if you have Woo Membership plugin installed)
+https://woo.com/products/woocommerce-memberships/
+
+This macro considers all active memberships of the current user and returns the posts configured within those memberships. It is not limited by post type; all posts specified in the membership are returned. The difference between this and **WC Membership Access Posts** is that it does not check only a selected membership, but iterates through all active memberships.
+
+**Use in the Query Builder:**
+Create a new Query in the Query builder.
+The Query Type should be Post Query. Navigate to the **Post & Page** section. In the **Post In** input, select this macro: **WC Membership Access All Posts**
+
+Note that this will return all post types, so if you want to limit it, don't forget to set Query to return only post types.
+
+---
+
+## WC Membership Access All Products
+(Only if you have Woo Membership plugin installed)
+https://woo.com/products/woocommerce-memberships/
+
+This macro returns all products available to the user, based on their active memberships. You can configure it to return only purchasable products, view-only products, or both types.
+
+**Use in the Query Builder:**
+Create a new Query in the Query builder.
+The Query Type should be Post Query. Navigate to the **Post & Page** section. In the **Post In** input, select this macro: **WC Membership Access All Products**
+
+---
+
+## WC Membership Discounted Products
+(Only if you have Woo Membership plugin installed)
+https://woo.com/products/woocommerce-memberships/
+
+This macro similarly returns all products from the user's active memberships that are eligible for membership discounts. It only includes products that are actively enabled within the memberships.
+
+**Use in the Query Builder:**
+Create a new Query in the Query builder.
+The Query Type should be Post Query. Navigate to the **Post & Page** section. In the **Post In** input, select this macro: **WC Membership Discounted Products**
+
+
+---
+
 ## WC Current User Active Memberships
 (Only if you have Woo Membership plugin installed)
 
