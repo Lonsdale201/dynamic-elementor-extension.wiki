@@ -31,6 +31,13 @@ If the discount rate, comes out to 0, or the user could buy the product for free
 
 ![image](https://github.com/Lonsdale201/dynamic-elementor-extension/assets/23199033/616598ec-e31a-452c-9904-54af00e8a384)
 
+## Advanced Price
+
+This dynamic tag is different in that it allows you to display both gross and net prices, handling both according to WooCommerce settings.
+
+![image](https://github.com/user-attachments/assets/eec67c8f-b943-435e-a1b6-e0a275ee2e35)
+
+
 ## Advanced Product Category
 
 **Usage**: Archive product pages, Shop page or anything else, except Single product templates and loop.
