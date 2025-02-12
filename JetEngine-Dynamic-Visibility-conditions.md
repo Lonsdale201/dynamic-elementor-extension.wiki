@@ -157,6 +157,9 @@ condition setting, which takes into account whether the current logged-in user h
 
 Select one or more available MemberPress memberships from the list to define the visibility of the element. If you select multiple memberships, the internal logic is OR-based, meaning the user must have at least one active membership to meet the condition.
 
+![image](https://github.com/user-attachments/assets/24d9d4a0-6226-49ba-90aa-29709f85fb8a)
+
+
 ## WordPress related Conditions
 
 * Check URL Path
