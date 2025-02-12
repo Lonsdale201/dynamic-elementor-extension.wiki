@@ -16,6 +16,8 @@ The following conditions are available when you create a specific product templa
 * Is Purchased By User
 * Is Product Subscription
 * Is Product Variable
+* Is Product Individually Sold
+* Is Product Bundle (woo product bundle plugin)
 
 **Attention!**
 
@@ -48,14 +50,26 @@ This allows you to display a product single template for your product that loads
 ### Is Purchased By User
 This allows you to display a product single template for your product that loads if the current user have previously purchased the product
 
+### Is Product Variable
+This allows you to display a product single template for your product that loads if the product is Variable type
+
+### Is Product Individually Sold
+
+This allows you to display a product single template for your product that loads if the product is Individually Sold
+
 ### Is Product Subscription
 **Required extra plugin** : WooCommerce Subscriptions
 Link: https://woocommerce.com/products/woocommerce-subscriptions/
 
-This allows you to display a product single template for your product that loads if the product is Subscriptions (simple, or variable)
+This allows you to display a product single template for your product that loads if the product is a Subscription type
 
-### Is Product Variable
-This allows you to display a product single template for your product that loads if the product is Variable type
+
+### Is Product Bundle
+**Required extra plugin** : Product Bundles for WooCommerce
+Link: https://woocommerce.com/products/product-bundles/
+
+This allows you to display a product single template for your product that loads if the product is a Bundle type
+
 
 ## Other not Woo related Conditions
 These conditions are more general and cannot be used when creating a product-specific template. But you can use it for a header, or footer,  or something more general. (single not supported yet)
