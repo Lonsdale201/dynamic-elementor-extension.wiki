@@ -1,4 +1,4 @@
-The plugin currently provides 12 dnyamic visibility conditions. These are related to Woo, Woo membership, Subscriptons, and Learndash.
+The plugin currently provides 13 dynamic visibility conditions. These are related to Woo, Woo membership, Subscriptons, Learndash and Memberpress
 
 ## Learndash specific conditions
 
