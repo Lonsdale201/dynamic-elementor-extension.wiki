@@ -33,6 +33,10 @@ If the discount rate, comes out to 0, or the user could buy the product for free
 
 ## Advanced Price
 
+**Usage**: Product single template, or Loop
+
+**Supported plugins:** WooCommerce
+
 This dynamic tag is different in that it allows you to display both gross and net prices, handling both according to WooCommerce settings.
 
 ![image](https://github.com/user-attachments/assets/eec67c8f-b943-435e-a1b6-e0a275ee2e35)
@@ -185,6 +189,17 @@ It only returns the stock count, but does not add whether I have stock or not. U
 **Supported plugins:** WooCommerce
 
 This Dynamic tag gives you the opportunity to label products, for example if they are Featured, or because they are virtual, or downloadable, or if they are sold individually. You can use the default texts from the language translation, but you can also enter your own. If you don't want something to appear in any of the 4 options, you can exclude it.
+
+Supported produt type:
+
+* featured *(technically this is not a product type, it is recommended to use the cusotm text option)*
+* sold_individually
+* digital
+* virtual
+* external
+* sale *(technically this is not a product type, it is recommended to use the cusotm text option)*
+* Woo Subscriptions
+* Woo Bundle
 
 ![image](https://github.com/Lonsdale201/dynamic-elementor-extension/assets/23199033/95d5c39a-363b-4eba-a484-ede4c888e6eb)
 
