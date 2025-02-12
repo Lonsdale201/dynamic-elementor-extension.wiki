@@ -144,6 +144,19 @@ You can use it anywhere. It takes the current user into account, and whether you
 
 condition setting, which takes into account whether the current logged-in user has already submitted a review for the given product. (It only takes taken into account what has been accepted)
 
+## Memberpress related condition(s)
+
+* Access Memberships
+
+### Usage
+
+#### Access Memberships
+**Where:** Anywhere on your site
+
+**Group:** MemberPress membership
+
+Select one or more available MemberPress memberships from the list to define the visibility of the element. If you select multiple memberships, the internal logic is OR-based, meaning the user must have at least one active membership to meet the condition.
+
 ## WordPress related Conditions
 
 * Check URL Path
