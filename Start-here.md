@@ -1,6 +1,6 @@
 # English description
 
-This plugin is a tool that primarily extends certain functions of **Elementor**. The main focus is on **Dynamic Tags**, but we also enhance the **Theme Conditions** and **Finder** features. In addition to Elementor, the plugin also extends **JetEngine** functionalities, such as **Macros** and the **Dynamic Visibility** condition system.
+This plugin is a tool that primarily extends certain functions of **Elementor**. The main focus is on **Dynamic Tags**, but we also enhance the **Theme Conditions** and **Finder** features. In addition to Elementor, the plugin also extends **JetEngine** functionalities, such as **Macros** , **Dynamic Visibility** condition system, and custom Callback for Dynamic field widget (JetEngine)
 
 Elementor's dynamic tags provide additional data that is not available by default. Besides WooCommerce, we support a wide range of integrations, including LearnDash, Woo Subscriptions, and Woo Membership plugins, as well as the WooCommerce Tab Manager (by SkyVerge).
 
@@ -14,7 +14,7 @@ This version maintains the technical details and context of the original descrip
 
 # Magyar leírás
 
-Ez A bővítmény egy olyan eszköz, amely alapjában az **Elementor** egyes funkcióit bővíti ki. A legnagyobb hangsúly a **dinamikus címkéken** van, de  a **Theme Conditions**, és **Finder-t** is kiegészítjük. Kiegészítésként az Elementor mellett, a **JetEngine** funkciót is bővíti, mint a **makrókat**, és a **Dynamic Visibility** condition rendszer-t.
+Ez A bővítmény egy olyan eszköz, amely alapjában az **Elementor** egyes funkcióit bővíti ki. A legnagyobb hangsúly a **dinamikus címkéken** van, de  a **Theme Conditions**, és **Finder-t** is kiegészítjük. Kiegészítésként az Elementor mellett, a **JetEngine** funkciót is bővíti, mint a **makrókat**, a **Dynamic Visibility** condition rendszer-t, és egyedi callback is biztosít a dynamic field widget (JetEngine) számára.
 
 Az Elementor dinamikus címkéi olyan kiegészítő adatokat ad, amit az Elementor alapból nem. A WooCommerce mellett, a széles skálán támogatjuk a LearnDash-t is, a Woo Subscriptions és Woo Membership bővítményeket is, továbbá a WooCommerce Tab Manager (By Skyverge), bővítményt is.
 
