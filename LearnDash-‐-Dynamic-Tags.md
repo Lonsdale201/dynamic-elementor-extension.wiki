@@ -1,1 +1,1 @@
-coming soon
+The dynamiic tags are already available, but we are still working on the documentation.
