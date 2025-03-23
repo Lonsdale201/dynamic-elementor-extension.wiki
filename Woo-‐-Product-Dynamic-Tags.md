@@ -3,6 +3,34 @@
 ## Description
 There are a number of dynamic tags you can use in single product templates, or in Loop templates (such as Elementor Loop, or JetEngine listing)
 
+## WooCommerce Dynamic tags
+
+* Advanced Stock
+* Advanced Sale Badge
+* Advanced Price
+* Advanced Product Category
+* Cart Values
+* Cart Tax Values
+* Free Shipping Amount
+* Product Height
+* Product Lenght
+* Product Shipping class
+* Product Tabs
+* Product Width
+* Product Weight
+* Product Attributes
+* Purchased Badge
+* Stock Quantity Extra
+* Stock Quantity
+* Special badge
+* Featured badge
+* Product Gallery Image
+* Sale time
+* Next Product / Previous Product
+* Next Product Image / Previous Product image
+* Variable price
+
+
 ## Advanced Stock
 
 **Usage**: Product single template, or Loop
