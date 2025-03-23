@@ -1,5 +1,3 @@
-## Table of Contents
-
 ## Description
 There are a number of dynamic tags you can use in single product templates, or in Loop templates (such as Elementor Loop, or JetEngine listing)
 
