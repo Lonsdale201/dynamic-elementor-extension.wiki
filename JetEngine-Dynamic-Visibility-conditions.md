@@ -10,6 +10,7 @@ The plugin currently provides 13 dynamic visibility conditions. These are relate
 * Course Reached Student Limit
 * Course Completed
 * Course Part of Any Group
+* Course Not started
 
 ### Usage
 
@@ -77,6 +78,15 @@ You can show or hide an item based on checking the current user completed the cu
 **Group:** LearnDash
 
 This will check the current course, is part of any group
+
+---
+
+#### Course Not started
+**Where:** Single Course template / Single post template (related to course) // Course listing (JetEngine)
+
+**Group:** LearnDash
+
+It checks if the user has already started their course.
 
 ---
 
@@ -164,6 +174,7 @@ Select one or more available MemberPress memberships from the list to define the
 
 * Check URL Path
 * Is Front Page
+* User Registration Time Elapsed
 
 ### Usage
 
@@ -185,3 +196,12 @@ If you specify "test2" in the visibility settings (value field), the rule will b
 **Group:** Other
 
 This condition looks at whether the item is currently displayed on the front page of the website (which is usually the "home page").
+
+---
+
+#### User Registration Time Elapsed
+**Where:** Anywhere on your site
+
+**Group:** Other
+
+This condition looks at when the user registered to the site. You can select how many hours, months of days or years have passed since that time. It displays or hides items depending on the setting.
