@@ -1,5 +1,7 @@
 # English description
 
+New Documentation page: https://lonsdale201.github.io/lonsdale-plugins.github.io/dynamic-ele-ext/
+
 This plugin is a tool that primarily extends certain functions of **Elementor**. The main focus is on **Dynamic Tags**, but we also enhance the **Theme Conditions** and **Finder** features. In addition to Elementor, the plugin also extends **JetEngine** functionalities, such as **Macros** , **Dynamic Visibility** condition system, and custom Callback for Dynamic field widget (JetEngine)
 
 Elementor's dynamic tags provide additional data that is not available by default. Besides WooCommerce, we support a wide range of integrations, including LearnDash, Woo Subscriptions, and Woo Membership plugins, as well as the WooCommerce Tab Manager (by SkyVerge).
